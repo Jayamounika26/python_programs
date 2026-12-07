@@ -74,9 +74,9 @@ Python3
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 19.4 MB  
-**Submitted:** 2026-12-07T10:49:09.807Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 19.3 MB (beats 46.59%)  
+**Submitted:** 2026-12-07T10:49:14.382Z  
 
 ```py
 class Solution:
