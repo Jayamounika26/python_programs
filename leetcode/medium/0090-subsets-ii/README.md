@@ -38,9 +38,9 @@ Output: [[],[0]]
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0 ms  
-**Memory:** 19.1 MB  
-**Submitted:** 2026-12-07T10:48:35.314Z  
+**Runtime:** 1 ms (beats 33.98%)  
+**Memory:** 19.3 MB (beats 82.87%)  
+**Submitted:** 2026-12-07T10:48:40.204Z  
 
 ```py
 class Solution:
